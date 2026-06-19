@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>María del Rosario Ruiz Rodríguez | Tarjeta Digital Profesional</title>
+    
+    <!-- Meta Tags para SEO y Redes Sociales -->
+    <meta name="description" content="Tarjeta digital profesional de María del Rosario Ruiz Rodríguez. Administrativa con experiencia en gestión, atención al cliente y organización documental.">
+    <meta property="og:title" content="María del Rosario Ruiz Rodríguez | Tarjeta Digital Profesional">
+    <meta property="og:description" content="Contacto profesional, redes sociales y vCard de María del Rosario Ruiz Rodríguez, Administrativa en Sevilla.">
+    <meta property="og:image" content="assets/profile.png">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <!-- Cabecera de Perfil -->
+        <header class="profile-header">
+            <div class="avatar-container">
+                <img src="assets/profile.png" alt="María del Rosario Ruiz Rodríguez" class="profile-avatar" id="profileImage">
+            </div>
+            <h1 class="profile-name">María del Rosario Ruiz Rodríguez</h1>
+            <p class="profile-title">Administrativa</p>
+            <div class="profile-location">
+                <!-- Icono de ubicación SVG -->
+                <svg class="icon-location" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
+                </svg>
+                <span>Sevilla, España</span>
+            </div>
+        </header>
+
+        <!-- Presentación Profesional -->
+        <section class="profile-bio">
+            <p>
+                Administrativa con amplia experiencia en gestión administrativa, atención al cliente, organización documental y soporte a la gestión empresarial. Profesional organizada, comprometida y orientada a resultados.
+            </p>
+        </section>
+
+        <!-- Acciones Principales (vCard y QR) -->
+        <section class="quick-actions">
+            <button id="btnVCard" class="btn-action btn-primary" title="Guardar contacto en la agenda">
+                <!-- Icono Guardar Contacto SVG -->
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 12v7H5v-7H3v7c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-7h-2zm-6 .67l2.59-2.58L17 11.5l-5 5-5-5 1.41-1.41L11 12.67V3h2v9.67z" fill="currentColor"/>
+                </svg>
+                <span>Añadir a Contactos</span>
+            </button>
+            <button id="btnQR" class="btn-action btn-secondary" title="Compartir tarjeta mediante Código QR">
+                <!-- Icono QR SVG -->
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 11h8V3H3v8zm2-6h4v4H5V5zM3 21h8v-8H3v8zm2-6h4v4H5v-4zM13 3v8h8V3h-8zm6 6h-4V5h4v4zM13 13h2v2h-2zm2 2h2v2h-2zm-2 2h2v2h-2zm2 2h2v2h-2zm2-2h2v2h-2zm0-4h2v2h-2zm2 2h2v2h-2z" fill="currentColor"/>
+                </svg>
+                <span>Compartir QR</span>
+            </button>
+        </section>
+
+        <!-- Canales de Contacto (Enlaces / Hub) -->
+        <main class="contact-links">
+            <!-- Llamar -->
+            <a href="tel:+34691191913" class="link-item" id="linkCall">
+                <div class="link-icon-container call-bg">
+                    <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                    </svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-title">Llamar directo</span>
+                    <span class="link-subtitle">691 191 913</span>
+                </div>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" fill="currentColor"/>
+                </svg>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/34691191913" target="_blank" rel="noopener noreferrer" class="link-item" id="linkWhatsapp">
+                <div class="link-icon-container whatsapp-bg">
+                    <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm0 1.66c2.2 0 4.27.86 5.82 2.41a8.17 8.17 0 0 1 2.41 5.84c0 4.54-3.7 8.24-8.24 8.24-1.42 0-2.82-.37-4.06-1.07l-.29-.17-3.02.79.81-2.94-.18-.3a8.196 8.196 0 0 1-1.25-4.29c0-4.54 3.7-8.24 8.24-8.24zm-3.62 4.88c-.2 0-.33.03-.5.22-.17.2-.66.65-.66 1.58 0 .93.68 1.83.77 1.96.1.13 1.31 2.01 3.19 2.82.44.2 1 .37 1.34.48.34.11.66.09.91.05.28-.04.86-.35 1.01-.69.15-.34.15-.63.1-.69-.05-.06-.18-.1-.38-.2s-1.18-.58-1.36-.65c-.18-.07-.31-.1-.44.1-.13.2-.5.63-.61.76-.11.13-.23.15-.43.05-.2-.1-1.25-.46-2.39-1.48-.88-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.08-.56.1-.09.2-.23.3-.35.1-.12.13-.2.2-.33.07-.13.03-.25-.02-.35-.05-.1-.44-1.07-.61-1.48-.17-.4-.36-.34-.5-.35l-.42-.01z"/>
+                    </svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-title">WhatsApp</span>
+                    <span class="link-subtitle">Mensaje directo</span>
+                </div>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" fill="currentColor"/>
+                </svg>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/chari-ruiz-3b238a415/" target="_blank" rel="noopener noreferrer" class="link-item" id="linkLinkedin">
+                <div class="link-icon-container linkedin-bg">
+                    <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-title">LinkedIn</span>
+                    <span class="link-subtitle">Perfil profesional</span>
+                </div>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" fill="currentColor"/>
+                </svg>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/charuirod/" target="_blank" rel="noopener noreferrer" class="link-item" id="linkInstagram">
+                <div class="link-icon-container instagram-bg">
+                    <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+                    </svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-title">Instagram</span>
+                    <span class="link-subtitle">Perfil personal</span>
+                </div>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" fill="currentColor"/>
+                </svg>
+            </a>
+
+            <!-- Gmail -->
+            <a href="mailto:charuirod@gmail.com" class="link-item" id="linkGmail">
+                <div class="link-icon-container gmail-bg">
+                    <svg class="link-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                    </svg>
+                </div>
+                <div class="link-text">
+                    <span class="link-title">Correo electrónico</span>
+                    <span class="link-subtitle">charuirod@gmail.com</span>
+                </div>
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.41z" fill="currentColor"/>
+                </svg>
+            </a>
+        </main>
+
+        <!-- Pie de Página -->
+        <footer class="profile-footer">
+            <p class="footer-status">Disponible para nuevas oportunidades profesionales y colaboraciones.</p>
+            <p class="footer-credits">&copy; 2026 María del Rosario Ruiz. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <!-- Modal para el Código QR -->
+    <div id="qrModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="btnCloseModal" aria-label="Cerrar modal">&times;</button>
+            <h2 class="modal-title">Compartir Tarjeta</h2>
+            <p class="modal-desc">Escanea este código QR con la cámara de tu móvil para abrir esta tarjeta digital al instante.</p>
+            <div class="qr-container">
+                <!-- Se generará o cargará dinámicamente con JS -->
+                <img id="qrImage" src="" alt="Código QR para compartir tarjeta digital">
+            </div>
+            <p class="qr-url" id="qrUrlText"></p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
